@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | | **Reg. No.:** 2601733
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
@@ -70,7 +70,8 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL simulation
 
-*[ Paste the Proteus KVL simulation screenshot here ]*
+<img width="1912" height="1065" alt="Screenshot 2026-10-08 154946" src="https://github.com/user-attachments/assets/a50179df-d4c6-4c9b-b84a-69cbd56e3e60" />
+
 
 **Figure 3:** Proteus simulation of KVL circuit
 
