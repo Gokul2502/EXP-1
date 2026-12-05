@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** | | **Reg. No.:**| 2601733|
+| **Name:** |GOKUL K | **Reg. No.:**| 26017366|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |4-12-2026 | **Batch / Section:** |26ODJ084 |
 
 ---
 
