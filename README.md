@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** | | **Reg. No.:** 2601733
+| **Name:** | | **Reg. No.:**| 2601733|
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
