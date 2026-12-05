@@ -70,14 +70,15 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL simulation
 
-<img width="1912" height="1065" alt="Screenshot 2026-10-08 154946" src="https://github.com/user-attachments/assets/a50179df-d4c6-4c9b-b84a-69cbd56e3e60" />
+<img width="533" height="395" alt="image" src="https://github.com/user-attachments/assets/107714f8-dcbe-459c-93ee-2ad62f5f1eab" />
+
 
 
 **Figure 3:** Proteus simulation of KVL circuit
 
 ### B. KCL simulation
 
-*[ Paste the Proteus KCL simulation screenshot here ]*
+<img width="1912" height="1065" alt="Screenshot 2026-10-08 154946" src="https://github.com/user-attachments/assets/a50179df-d4c6-4c9b-b84a-69cbd56e3e60" />
 
 **Figure 4:** Proteus simulation of KCL circuit
 
@@ -85,13 +86,8 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL – Voltage measurements
 
-| S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
+<img width="882" height="137" alt="image" src="https://github.com/user-attachments/assets/63cff8dc-6d80-4503-8f89-03744ba04fe6" />
+
 
 ### B. KCL – Current measurements
 
